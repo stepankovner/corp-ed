@@ -83,7 +83,7 @@ services:
   # система только для чтения; процессор ограничен, чтобы пересортировка
   # не отнимала его у API и воркера целиком.
   reranker:
-    image: ghcr.io/huggingface/text-embeddings-inference:cpu-1.9.4@sha256:2538ea1c9640d3763b15af668039d24172d063b42337b0c27796fc2be180c78d
+    image: ghcr.io/huggingface/text-embeddings-inference:cpu-1.10.1@sha256:65757d88b73e0a897d63716e4069116e90789b3dd7524dab420133f175e3718f
     profiles: ["reranker"]
     command: ["--model-id", "/model", "--port", "8080", "--max-client-batch-size", "64", "--auto-truncate"]
     user: "65534:65534"
